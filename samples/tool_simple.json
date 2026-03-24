@@ -1,0 +1,6 @@
+{
+  "name": "simple_lookup",
+  "estimated_tokens": 100,
+  "estimated_cost_usd": 0.0001,
+  "estimated_latency_ms": 200
+}

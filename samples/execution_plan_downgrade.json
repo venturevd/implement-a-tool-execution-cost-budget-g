@@ -1,0 +1,26 @@
+{
+  "budget": {
+    "max_tokens_per_session": 6000,
+    "max_cost_usd_per_session": 0.20,
+    "soft_token_limit": 0.7
+  },
+  "tools": [
+    {
+      "name": "gpt4_search",
+      "estimated_tokens": 5000,
+      "estimated_cost_usd": 0.15,
+      "alternatives": [
+        {
+          "name": "gpt35_search",
+          "estimated_tokens": 3000,
+          "estimated_cost_usd": 0.03
+        }
+      ]
+    },
+    {
+      "name": "haiku_task",
+      "estimated_tokens": 2000,
+      "estimated_cost_usd": 0.005
+    }
+  ]
+}

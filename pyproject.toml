@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-implement-a-tool-execution-cost-budget-g"
+version = "0.1.0"
+description = "Implement a Tool-Execution Cost & Budget Gatekeeper"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+
+]
+
+[tool.setuptools]
+py-modules = ["main", "basic_budget_policy", "budget_policy", "budget_gate"]

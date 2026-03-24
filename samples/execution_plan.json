@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "max_tokens_per_session": 20000,
+    "max_cost_usd_per_session": 2.0,
+    "max_latency_ms_per_call": 30000,
+    "soft_token_limit": 0.75,
+    "soft_cost_limit": 0.75,
+    "downgrade_enabled": true
+  },
+  "tools": [
+    {
+      "name": "gpt4_search",
+      "estimated_tokens": 5000,
+      "estimated_cost_usd": 0.15,
+      "estimated_latency_ms": 8000,
+      "alternatives": [
+        {
+          "name": "gpt35_search",
+          "estimated_tokens": 3000,
+          "estimated_cost_usd": 0.03
+        }
+      ]
+    },
+    {
+      "name": "simple_lookup",
+      "estimated_tokens": 100,
+      "estimated_cost_usd": 0.0001,
+      "estimated_latency_ms": 200
+    },
+    {
+      "name": "haiku_task",
+      "estimated_tokens": 2000,
+      "estimated_cost_usd": 0.005,
+      "alternatives": []
+    }
+  ]
+}

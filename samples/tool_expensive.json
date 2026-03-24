@@ -1,0 +1,13 @@
+{
+  "name": "claude_opus_analysis",
+  "estimated_tokens": 50000,
+  "estimated_cost_usd": 5.00,
+  "estimated_latency_ms": 50000,
+  "alternatives": [
+    {
+      "name": "claude_sonnet_analysis",
+      "estimated_tokens": 25000,
+      "estimated_cost_usd": 1.50
+    }
+  ]
+}
